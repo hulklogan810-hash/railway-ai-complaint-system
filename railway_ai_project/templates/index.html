@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RailResolve AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🚆 RailResolve AI</h2>
+    <p class="subtitle">Submit a Complaint</p>
+
+    <form method="POST">
+
+        <label>User ID / Mobile</label>
+        <input type="text" name="userid" placeholder="Enter your ID" required>
+
+        <div class="row">
+            <input type="text" name="pnr" placeholder="PNR Number" required>
+            <input type="text" name="train" placeholder="Train Number" required>
+        </div>
+
+        <label>Complaint Description</label>
+        <textarea name="complaint" placeholder="Describe your issue..." required></textarea>
+
+        <button type="submit">Submit Complaint</button>
+
+    </form>
+</div>
+
+</body>
+</html>
